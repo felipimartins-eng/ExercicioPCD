@@ -1,0 +1,8 @@
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\bin\Debug\Tarefa6.exe.config
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\bin\Debug\Tarefa6.exe
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\bin\Debug\Tarefa6.pdb
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\obj\Debug\Tarefa6.csproj.AssemblyReference.cache
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\obj\Debug\Tarefa6.csproj.CoreCompileInputs.cache
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\obj\Debug\Tarefa6.exe
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\obj\Debug\Tarefa6.pdb
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa6\Repositorios\Tarefa6\obj\Debug\Tarefa6.exe.config
